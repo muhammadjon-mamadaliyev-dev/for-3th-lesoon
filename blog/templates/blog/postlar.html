@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load static %}
+{% block head %}
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+{% endblock head %}
+{% block title %}Index title{% endblock title %}
+{% block content %}
+<div class="post-header">
+    <h2>{% block postlar_sarlavha %}{% endblock postlar_sarlavha %}</h2>
+    <p> {% block postlar_sarlavha_izohi %}{% endblock  %}</p>
+</div>
+<div class="posts">
+
+    {% block postlar %}{% endblock postlar %}
+</div>
+{%endblock content%}
